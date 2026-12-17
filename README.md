@@ -5,6 +5,10 @@ Game 1/4 (not locked how many version/eps it have). Just 1 hero that wandering a
 This is playable game that already been publish at itch.io. So it doesnt need to download but people can download if they want.
 SUPPORT ME PLEASE..
 
+#Control
+This game using the basic control of game which is W A D , up-arrow left-arrow right-arrow and space bar for jump.
+For the next arcs will add more button due to addition of mechanics in the game.
+
 <img width="1153" height="645" alt="Screenshot 2026-12-18 000816" src="https://github.com/user-attachments/assets/dca0e0fe-e277-4812-a742-57e125e076e8" />
 
 #AI Verification
