@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cliewm2gge6i1"
-path="res://.godot/imported/TheHero1.png-e78ca3c2bfa298717566051ebea8acdf.ctex"
+uid="uid://2i41dft2qg8f"
+path="res://.godot/imported/dragon_boss.png-f34cef6e9b250343405860b5cace1e2a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TheHero1.png"
-dest_files=["res://.godot/imported/TheHero1.png-e78ca3c2bfa298717566051ebea8acdf.ctex"]
+source_file="res://assets/sprites/dragon_boss.png"
+dest_files=["res://.godot/imported/dragon_boss.png-f34cef6e9b250343405860b5cace1e2a.ctex"]
 
 [params]
 

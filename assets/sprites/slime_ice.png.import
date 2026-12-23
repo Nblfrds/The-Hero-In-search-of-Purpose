@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hq14sfudhvrg"
-path="res://.godot/imported/TheHero1.apple-touch-icon.png-9da67a352b1171165d686edd4a4ca01e.ctex"
+uid="uid://deoonokd142qo"
+path="res://.godot/imported/slime_ice.png-12318a4edb9980aff94f828e3c696ca4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TheHero1.apple-touch-icon.png"
-dest_files=["res://.godot/imported/TheHero1.apple-touch-icon.png-9da67a352b1171165d686edd4a4ca01e.ctex"]
+source_file="res://assets/sprites/slime_ice.png"
+dest_files=["res://.godot/imported/slime_ice.png-12318a4edb9980aff94f828e3c696ca4.ctex"]
 
 [params]
 

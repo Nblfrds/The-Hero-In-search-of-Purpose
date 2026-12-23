@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn0oxjr5fwjp6"
-path="res://.godot/imported/TheHero1.icon.png-bef8111abfbaea647458e41244a3c763.ctex"
+uid="uid://70pmoq104q3g"
+path="res://.godot/imported/slime_desert.png-698e879f95316190221cabd066613590.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://TheHero1.icon.png"
-dest_files=["res://.godot/imported/TheHero1.icon.png-bef8111abfbaea647458e41244a3c763.ctex"]
+source_file="res://assets/sprites/slime_desert.png"
+dest_files=["res://.godot/imported/slime_desert.png-698e879f95316190221cabd066613590.ctex"]
 
 [params]
 
